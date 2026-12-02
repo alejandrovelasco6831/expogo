@@ -1,0 +1,162 @@
+/* Estilos generales de la página */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7f6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Tarjeta central blanca con sombra */
+.container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+/* Título principal */
+h1 {
+  color: #2c3e50;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Subtítulo o descripción */
+.description {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+/* Número del contador en azul primario */
+.counter-box {
+  display: inline-block;
+  font-size: 48px;
+  font-weight: bold;
+  color: #3498db;
+  margin: 10px 0 18px 0;
+  padding: 6px 20px;
+  border-radius: 8px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Reto 2: Cuando supera los 10 clics, cambia el color del texto y su fondo */
+.counter-box.supera-diez {
+  color: #e74c3c;
+  background-color: #fdecea;
+}
+
+/* Contenedor para acomodar los dos botones */
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Botón principal verde brillante */
+.btn-click {
+  background-color: #2ecc71;
+  color: #ffffff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(46, 204, 113, 0.2);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-click:hover {
+  background-color: #27ae60;
+  transform: translateY(-1px);
+}
+
+.btn-click:active {
+  transform: translateY(0);
+}
+
+/* Reto 1: Segundo botón para reiniciar a cero */
+.btn-reset {
+  background-color: #e74c3c;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(231, 76, 60, 0.2);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-reset:hover {
+  background-color: #c0392b;
+  transform: translateY(-1px);
+}
+
+.btn-reset:active {
+  transform: translateY(0);
+}
+
+/* Contenedor de la tabla con scroll vertical si hay muchos registros */
+.table-container {
+  width: 100%;
+  max-height: 220px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Cabecera fija de la tabla */
+th {
+  background-color: #f8f9fa;
+  color: #7f8c8d;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+}
+
+/* Celdas del cuerpo de la tabla */
+td {
+  color: #333333;
+  font-size: 14px;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr {
+  background-color: #ffffff;
+}
+
+/* Color alterno en las filas pares para que se vea más ordenado */
+tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}

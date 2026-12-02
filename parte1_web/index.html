@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactividad con el DOM</title>
+  <!-- Enlazamos nuestra hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Tarjeta principal centrada -->
+  <main class="container">
+    <h1>Interactividad con el DOM</h1>
+    <p class="description">
+      Haz clic en el botón para incrementar el contador y registrar la hora exacta del evento en la tabla.
+    </p>
+
+    <!-- Número grande donde se muestra el contador -->
+    <div id="contador" class="counter-box">0</div>
+
+    <!-- Botones de acción (clic principal + reto de reiniciar) -->
+    <div class="botones">
+      <button id="btn-like" class="btn-click" type="button">¡Haz Clic Aquí!</button>
+      <button id="btn-reiniciar" class="btn-reset" type="button">Reiniciar a cero</button>
+    </div>
+
+    <!-- Contenedor de la tabla de registros -->
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Nº Clic</th>
+            <th>Hora</th>
+          </tr>
+        </thead>
+        <!-- Aquí se van agregando las filas dinámicamente con JavaScript -->
+        <tbody id="tabla-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Enlazamos nuestro archivo JavaScript al final del body -->
+  <script src="script.js"></script>
+</body>
+</html>
